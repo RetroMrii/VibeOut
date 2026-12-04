@@ -17,7 +17,9 @@ secrets/
 
 # Local data and experiment outputs
 data/
-datasets/
+datasets/**/raw/
+datasets/**/processed/
+datasets/**/outputs/
 outputs/
 artifacts/
 checkpoints/
